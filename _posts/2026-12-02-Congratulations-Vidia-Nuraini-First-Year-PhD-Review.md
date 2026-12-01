@@ -7,13 +7,10 @@ excerpt: "The Kumar Research Group congratulates Vidia Afina Nuraini on the succ
 ---
 
 <div class="vidia-stage">
-<div class="congrats-rise" aria-hidden="true">
-    <img class="rise rise-left rise-a" src="{{ site.baseurl }}/assets/images/vidia/congratulations-flow.png" alt="">
-    <img class="rise rise-left rise-b" src="{{ site.baseurl }}/assets/images/vidia/congratulations-flow.png" alt="">
-    <img class="rise rise-left rise-c" src="{{ site.baseurl }}/assets/images/vidia/congratulations-flow.png" alt="">
-    <img class="rise rise-right rise-a" src="{{ site.baseurl }}/assets/images/vidia/congratulations-flow.png" alt="">
-    <img class="rise rise-right rise-b" src="{{ site.baseurl }}/assets/images/vidia/congratulations-flow.png" alt="">
-    <img class="rise rise-right rise-c" src="{{ site.baseurl }}/assets/images/vidia/congratulations-flow.png" alt="">
+<div class="lane lane-left" aria-hidden="true">
+    <img class="rise rise-a" src="{{ site.baseurl }}/assets/images/vidia/congratulations-flow.png" alt="">
+    <img class="rise rise-b" src="{{ site.baseurl }}/assets/images/vidia/congratulations-flow.png" alt="">
+    <img class="rise rise-c" src="{{ site.baseurl }}/assets/images/vidia/congratulations-flow.png" alt="">
 </div>
 
 <div class="post-content">
@@ -25,26 +22,41 @@ excerpt: "The Kumar Research Group congratulates Vidia Afina Nuraini on the succ
 
     <p>A first-year review asks a student to show that the project is underway, the questions are sharp, and the work ahead is worth the years still to come. Vidia met that standard. The group commends her dedication through this first year: the hours at the bench, the care in the chemistry, and the commitment she has brought to the synthesis of fused tetracyclic indoles and cyclic peptide mimics.</p>
 
-    <p>That progress has been shaped by the guidance of her supervisor, <strong>Professor Naresh Kumar</strong>. His support, and the standard he sets for medicinal chemistry in this group, have given Vidia a strong foundation for the years ahead. The group thanks him for the supervision that has carried this project through its first year.</p>
+    <p>That progress has been shaped by the guidance of her supervisor, Professor Naresh Kumar. His support, and the standard he sets for medicinal chemistry in this group, have given Vidia a strong foundation for the years ahead. The group thanks him for the supervision that has carried this project through its first year.</p>
 
     <p>Vidia's research sits with the group's work on antimicrobial resistance: indole-based peptide mimics designed to act where existing antibiotics fail. The first year is the opening chapter. The Kumar Research Group cannot wait to read more about the groundbreaking discoveries still to come from her PhD.</p>
 
     <p>Congratulations, Vidia. We are proud of you.</p>
 </div>
+
+<div class="lane lane-right" aria-hidden="true">
+    <img class="rise rise-a" src="{{ site.baseurl }}/assets/images/vidia/congratulations-flow.png" alt="">
+    <img class="rise rise-b" src="{{ site.baseurl }}/assets/images/vidia/congratulations-flow.png" alt="">
+    <img class="rise rise-c" src="{{ site.baseurl }}/assets/images/vidia/congratulations-flow.png" alt="">
+</div>
 </div>
 
 <style>
 .vidia-stage {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) minmax(0, 680px) minmax(0, 1fr);
+    column-gap: 28px;
+    align-items: stretch;
+    width: 100%;
+}
+
+.lane {
     position: relative;
     overflow: hidden;
-    width: 100%;
+    min-height: 100%;
+    pointer-events: none;
 }
 
 .vidia-stage > .post-content {
     position: relative;
     z-index: 1;
-    max-width: 640px;
-    margin: 0 auto;
+    max-width: 680px;
+    margin: 0;
     box-sizing: border-box;
 }
 
@@ -75,54 +87,46 @@ excerpt: "The Kumar Research Group congratulates Vidia Afina Nuraini on the succ
     text-align: justify;
 }
 
-.congrats-rise {
+.lane .rise {
     position: absolute;
-    top: 0;
-    right: 0;
-    bottom: 0;
-    left: 0;
-    z-index: 0;
-    pointer-events: none;
-    overflow: hidden;
-}
-
-.congrats-rise .rise {
-    position: absolute;
+    width: min(100%, 190px);
     height: auto;
-    width: min(150px, calc((100% - 720px) / 2 - 24px));
-    max-width: calc((100% - 680px) / 2 - 20px);
     opacity: 0;
 }
 
-.rise-left { left: 8px; }
-.rise-right { right: 8px; }
+.lane-left .rise { right: 0; left: auto; }
+.lane-right .rise { left: 0; right: auto; }
 
-.rise-left.rise-a { animation: rise-left 15s linear infinite; }
-.rise-left.rise-b { width: min(120px, calc((100% - 720px) / 2 - 36px)); animation: rise-left 18s linear infinite; animation-delay: -6s; }
-.rise-left.rise-c { animation: rise-left 21s linear infinite; animation-delay: -12s; }
+.lane-left .rise-a { animation: rise-side 15s linear infinite; }
+.lane-left .rise-b { width: min(100%, 140px); animation: rise-side 18s linear infinite; animation-delay: -6s; }
+.lane-left .rise-c { animation: rise-side 21s linear infinite; animation-delay: -12s; }
 
-.rise-right.rise-a { animation: rise-right 16s linear infinite; animation-delay: -4s; }
-.rise-right.rise-b { width: min(120px, calc((100% - 720px) / 2 - 36px)); animation: rise-right 19s linear infinite; animation-delay: -10s; }
-.rise-right.rise-c { animation: rise-right 14s linear infinite; animation-delay: -7s; }
+.lane-right .rise-a { animation: rise-side 16s linear infinite; animation-delay: -4s; }
+.lane-right .rise-b { width: min(100%, 145px); animation: rise-side 19s linear infinite; animation-delay: -10s; }
+.lane-right .rise-c { animation: rise-side 14s linear infinite; animation-delay: -7s; }
 
-@keyframes rise-left {
-    0%   { top: 100%; opacity: 0; transform: rotate(-6deg); }
-    12%  { opacity: 1; }
-    100% { top: -36%; opacity: 0; transform: rotate(5deg); }
+@keyframes rise-side {
+    0%   { top: 100%; opacity: 0; transform: rotate(-4deg); }
+    14%  { opacity: 1; }
+    100% { top: -42%; opacity: 0; transform: rotate(4deg); }
 }
 
-@keyframes rise-right {
-    0%   { top: 104%; opacity: 0; transform: rotate(7deg); }
-    12%  { opacity: 1; }
-    100% { top: -34%; opacity: 0; transform: rotate(-4deg); }
-}
+@media (max-width: 860px) {
+    .vidia-stage {
+        display: block;
+    }
 
-@media (max-width: 1000px) {
-    .congrats-rise { display: none; }
-    .vidia-stage > .post-content { max-width: 800px; }
+    .lane { display: none; }
+
+    .vidia-stage > .post-content {
+        max-width: 800px;
+        margin: 0 auto;
+    }
 }
 
 @media (prefers-reduced-motion: reduce) {
-    .congrats-rise { display: none; }
+    .lane { display: none; }
+    .vidia-stage { display: block; }
+    .vidia-stage > .post-content { max-width: 800px; margin: 0 auto; }
 }
 </style>

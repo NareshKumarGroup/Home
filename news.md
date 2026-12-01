@@ -31,6 +31,8 @@ permalink: /news/
               <img src="{{ site.baseurl }}/assets/images/kiama2026/sebel-harbourside-kiama.jpg" alt="{{ latest_post.title }}" class="featured-img">
             {% elsif latest_post.title contains "Happy Birthday" and latest_post.title contains "Vidia" %}
               <img src="{{ site.baseurl }}/assets/images/vidia/IMG_8287.jpg" alt="{{ latest_post.title }}" class="featured-img">
+            {% elsif latest_post.title contains "First-Year" and latest_post.title contains "Vidia" %}
+              <img src="{{ site.baseurl }}/assets/images/vidia/IMG_8287.jpg" alt="{{ latest_post.title }}" class="featured-img featured-img-vidia">
             {% elsif latest_post.title contains "Vidia Nuraini" or latest_post.title contains "Vidi Nuraini" %}
               <img src="{{ site.baseurl }}/assets/images/vidia/presnetation1.JPG" alt="{{ latest_post.title }}" class="featured-img">
             {% elsif latest_post.title contains "Md Musfizur Hassan" %}
@@ -145,6 +147,10 @@ permalink: /news/
   object-fit: cover;
   border-radius: 8px;
   box-shadow: 0 4px 15px rgba(0,0,0,0.2);
+}
+
+.featured-img-vidia {
+  object-position: center 18%;
 }
 
 .featured-text {

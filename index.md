@@ -106,6 +106,8 @@ title: Home
                           <img src="{{ site.baseurl }}/assets/images/kiama2026/sebel-harbourside-kiama.jpg" alt="{{ featured_home_post.title }}" class="featured-img-home">
                         {% elsif featured_home_post.title contains "Happy Birthday" and featured_home_post.title contains "Vidia" %}
                           <img src="{{ site.baseurl }}/assets/images/vidia/IMG_8287.jpg" alt="{{ featured_home_post.title }}" class="featured-img-home">
+                        {% elsif featured_home_post.title contains "First-Year" and featured_home_post.title contains "Vidia" %}
+                          <img src="{{ site.baseurl }}/assets/images/vidia/IMG_8287.jpg" alt="{{ featured_home_post.title }}" class="featured-img-home featured-img-vidia">
                         {% elsif featured_home_post.title contains "Vidia Nuraini" or featured_home_post.title contains "Vidi Nuraini" %}
                           <img src="{{ site.baseurl }}/assets/images/vidia/presnetation1.JPG" alt="{{ featured_home_post.title }}" class="featured-img-home">
                         {% elsif featured_home_post.title contains "Md Musfizur Hassan" %}
@@ -453,6 +455,10 @@ title: Home
   object-fit: cover;
   border-radius: 8px;
   box-shadow: 0 4px 15px rgba(0,0,0,0.2);
+}
+
+.featured-img-vidia {
+  object-position: center 18%;
 }
 
 .featured-text-home {

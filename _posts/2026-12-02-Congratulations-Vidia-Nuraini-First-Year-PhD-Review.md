@@ -20,7 +20,7 @@ excerpt: "The Kumar Research Group congratulates Vidia Afina Nuraini on the succ
 
     <p>The Kumar Research Group is delighted to congratulate <strong>Vidia Afina Nuraini</strong> on the successful completion of her first-year PhD review, and on a <strong>satisfactory outcome</strong>.</p>
 
-    <p>A first-year review asks a student to show that the project is underway, the questions are sharp, and the work ahead is worth the years still to come. Vidia met that standard. The group commends her dedication through this first year: the hours at the bench, the care in the chemistry, and the commitment she has brought to the synthesis of fused tetracyclic indoles and cyclic peptide mimics.</p>
+    <p>A first-year review asks a student to show that the project is underway, the questions are sharp, and the work ahead is worth the years still to come. Vidia met that standard. The group commends her dedication through this first year.</p>
 
     <p>That progress has been shaped by the guidance of her supervisor, Professor Naresh Kumar. His support, and the standard he sets for medicinal chemistry in this group, have given Vidia a strong foundation for the years ahead. The group thanks him for the supervision that has carried this project through its first year.</p>
 
